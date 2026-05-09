@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#5a3e00"/>
+  <ellipse cx="400" cy="260" rx="160" ry="130" fill="#a0660a"/>
+  <!-- spikes -->
+  <polygon points="400,100 390,160 410,160" fill="#3b2a00"/>
+  <polygon points="460,120 445,175 465,170" fill="#3b2a00"/>
+  <polygon points="520,160 500,210 520,205" fill="#3b2a00"/>
+  <polygon points="550,220 525,265 545,260" fill="#3b2a00"/>
+  <polygon points="340,115 330,170 350,168" fill="#3b2a00"/>
+  <polygon points="280,150 268,205 288,200" fill="#3b2a00"/>
+  <polygon points="250,215 240,265 260,260" fill="#3b2a00"/>
+  <polygon points="255,300 248,350 268,342" fill="#3b2a00"/>
+  <polygon points="545,300 540,350 560,342" fill="#3b2a00"/>
+  <polygon points="480,370 470,415 490,410" fill="#3b2a00"/>
+  <polygon points="320,375 310,418 330,412" fill="#3b2a00"/>
+  <!-- flesh hint -->
+  <ellipse cx="400" cy="270" rx="80" ry="60" fill="#ffd700" opacity="0.3"/>
+  <text x="400" y="460" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#ffd700">🌵 Fresh Durian</text>
+</svg>

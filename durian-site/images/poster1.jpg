@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3b2a00"/>
+      <stop offset="100%" style="stop-color:#a0660a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <!-- decorative circles -->
+  <circle cx="400" cy="220" r="160" fill="none" stroke="#ffd700" stroke-width="3" opacity="0.4"/>
+  <circle cx="400" cy="220" r="130" fill="none" stroke="#ffd700" stroke-width="1.5" opacity="0.3"/>
+  <!-- durian icon -->
+  <ellipse cx="400" cy="215" rx="70" ry="58" fill="#c8860a"/>
+  <polygon points="400,140 394,168 406,168" fill="#5a3e00"/>
+  <polygon points="430,148 422,174 434,172" fill="#5a3e00"/>
+  <polygon points="455,168 444,192 456,190" fill="#5a3e00"/>
+  <polygon points="370,148 362,174 374,172" fill="#5a3e00"/>
+  <polygon points="345,168 336,192 348,190" fill="#5a3e00"/>
+  <!-- text -->
+  <text x="400" y="330" text-anchor="middle" font-family="Georgia, serif" font-size="42" font-weight="bold" fill="#ffd700">DURIAN KING</text>
+  <text x="400" y="368" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#fff8e1">Annual Festival 2026</text>
+  <rect x="200" y="385" width="400" height="2" fill="#ffd700" opacity="0.5"/>
+  <text x="400" y="415" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#c8a96e">July 19 · Johor Bahru, Malaysia</text>
+  <text x="400" y="445" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#c8a96e">Tastings · Music · Competition</text>
+</svg>
